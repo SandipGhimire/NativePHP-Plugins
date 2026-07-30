@@ -1,0 +1,15 @@
+[submodule "Biometric"]
+	path = Biometric
+	url = https://github.com/SandipGhimire/NativePHP-MobileBiometric.git
+[submodule "Scanner"]
+	path = Scanner
+	url = https://github.com/SandipGhimire/NativePHP-MobileScanner.git
+[submodule "Browser"]
+	path = Browser
+	url = https://github.com/SandipGhimire/NativePHP-MobileBrowser.git
+[submodule "FileAccess"]
+	path = FileAccess
+	url = https://github.com/SandipGhimire/NativePHP-MobileFileAccess.git
+[submodule "SecureStorage"]
+        path = SecureStorage
+        url = https://github.com/SandipGhimire/NativePHP-MobileSecureStorage.git
